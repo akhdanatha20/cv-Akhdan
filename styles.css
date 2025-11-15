@@ -136,9 +136,9 @@ body {
   left: 0;
   width: 100%;
   /* INSTRUKSI: Ubah background color navbar di sini */
-  background: rgba(255, 255, 255, 0.95); /* Semi-transparent white */
+  background: rgba(0, 0, 0, 0.95); /* Semi-transparent white */
   backdrop-filter: blur(10px); /* EFEK: Blur background di belakang navbar */
-  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   z-index: 1000; /* PENTING: Navbar selalu di atas elemen lain */
   transition: all 0.3s ease; /* EFEK: Smooth transition saat change */
 }
@@ -158,13 +158,13 @@ body {
 .nav-logo a {
   font-size: 24px;
   font-weight: 700;
-  color: #2c3e50;
+  color: #ffe354;
   text-decoration: none;
   transition: color 0.3s ease;
 }
 
 .nav-logo a:hover {
-  color: #3498db;
+  color: #ffe354;
 }
 
 /* Menu navigasi */
@@ -176,7 +176,7 @@ body {
 
 .nav-link {
   text-decoration: none;
-  color: #333;
+  color: #ffe354;
   font-weight: 500;
   transition: color 0.3s ease;
   position: relative;
@@ -185,7 +185,7 @@ body {
 /* Efek hover untuk nav links */
 .nav-link:hover,
 .nav-link.active {
-  color: #3498db; /* INSTRUKSI: Ubah warna saat hover/active */
+  color: #ffe354; /* INSTRUKSI: Ubah warna saat hover/active */
 }
 
 /* Underline effect untuk active/hover nav links */
@@ -196,7 +196,7 @@ body {
   left: 0;
   width: 0; /* Start width = 0 */
   height: 2px; /* INSTRUKSI: Ubah tinggi underline */
-  background: #3498db; /* INSTRUKSI: Ubah warna underline */
+  background: #ffe354; /* INSTRUKSI: Ubah warna underline */
   transition: width 0.3s ease; /* EFEK: Animasi width */
 }
 
@@ -240,8 +240,8 @@ body {
   display: flex;
   align-items: center; /* EFEK: Vertical center */
   /* INSTRUKSI: Ganti warna gradient di sini */
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  color: white; /* INSTRUKSI: Warna text di hero */
+  background: linear-gradient(135deg, #580707 0%, #f60606 100%);
+  color: rgb(0, 0, 0); /* INSTRUKSI: Warna text di hero */
   position: relative;
   overflow: hidden;
 }
@@ -280,7 +280,7 @@ body {
   height: 300px;
   border-radius: 50%;
   object-fit: cover;
-  border: 5px solid rgba(255, 255, 255, 0.3);
+  border: 5px solid rgba(0, 0, 0, 0.3);
   transition: transform 0.3s ease;
 }
 
@@ -363,7 +363,7 @@ body {
   width: 50px; /* INSTRUKSI: Ukuran icon (lebar) */
   height: 50px; /* INSTRUKSI: Ukuran icon (tinggi) */
   background: rgba(255, 255, 255, 0.1); /* EFEK: Background semi-transparan */
-  color: white; /* INSTRUKSI: Warna icon */
+  color: rgb(0, 0, 0); /* INSTRUKSI: Warna icon */
   border-radius: 50%; /* EFEK: Bulat sempurna */
   font-size: 20px; /* INSTRUKSI: Ukuran icon */
   text-decoration: none;
@@ -443,24 +443,24 @@ body {
   font-size: 16px; /* INSTRUKSI: Ukuran text */
 }
 
-/* Primary button (biru) */
+/* Primary button () */
 .btn-primary {
-  background: #3498db; /* INSTRUKSI: Warna background (biru) */
-  color: white; /* INSTRUKSI: Warna text */
-  border-color: #3498db; /* INSTRUKSI: Warna border (match background) */
+  background: #ffe354; /* INSTRUKSI: Warna background (biru) */
+  color: rgb(0, 0, 0); /* INSTRUKSI: Warna text */
+  border-color: #ffe354; /* INSTRUKSI: Warna border (match background) */
 }
 
 /* Hover effect primary button - berubah jadi outline */
 .btn-primary:hover {
   background: transparent; /* EFEK: Background hilang saat hover */
-  color: #3498db; /* EFEK: Text jadi warna primary */
-  border-color: #3498db; /* EFEK: Border tetap */
+  color: #ffe354; /* EFEK: Text jadi warna primary */
+  border-color: #ffe354; /* EFEK: Border tetap */
 }
 
 /* Secondary button (outline putih) */
 .btn-secondary {
   background: transparent; /* PENJELASAN: Transparan, hanya border */
-  color: white; /* INSTRUKSI: Warna text */
+  color: rgb(0, 0, 0); /* INSTRUKSI: Warna text */
   border-color: white; /* INSTRUKSI: Warna border */
 }
 
@@ -500,7 +500,7 @@ section {
 .section-title h2 {
   font-size: 2.5rem; /* INSTRUKSI: Ukuran judul section */
   font-weight: 700; /* PENJELASAN: Bold */
-  color: #2c3e50; /* INSTRUKSI: Warna judul */
+  color: #ffe354; /* INSTRUKSI: Warna judul */
   margin-bottom: 15px; /* INSTRUKSI: Jarak ke subtitle */
   position: relative; /* EFEK: Untuk underline effect */
   display: inline-block;
@@ -515,13 +515,13 @@ section {
   transform: translateX(-50%); /* EFEK: Perfect center */
   width: 60px; /* INSTRUKSI: Panjang garis */
   height: 3px; /* INSTRUKSI: Ketebalan garis */
-  background: #3498db; /* INSTRUKSI: Warna garis (match primary color) */
+  background: #ffe354; /* INSTRUKSI: Warna garis (match primary color) */
 }
 
 /* Subtitle/deskripsi section */
 .section-title p {
   font-size: 1.1rem; /* INSTRUKSI: Ukuran subtitle */
-  color: #666; /* INSTRUKSI: Warna text (abu-abu) */
+  color: #ffffff; /* INSTRUKSI: Warna text (abu-abu) */
   max-width: 600px; /* INSTRUKSI: Lebar maksimal untuk readability */
   margin: 0 auto; /* EFEK: Center alignment */
 }
@@ -543,7 +543,7 @@ section {
 
 /* About section dengan background abu-abu terang */
 .about {
-  background: #f8f9fa; /* INSTRUKSI: Warna background section */
+  background: #000000; /* INSTRUKSI: Warna background section */
 }
 
 /* Container content about - 2 kolom layout */
@@ -557,7 +557,7 @@ section {
 /* Judul dalam about-text */
 .about-text h3 {
   font-size: 1.8rem; /* INSTRUKSI: Ukuran judul about */
-  color: #2c3e50; /* INSTRUKSI: Warna judul */
+  color: #ffffff; /* INSTRUKSI: Warna judul */
   margin-bottom: 20px; /* INSTRUKSI: Jarak ke paragraf */
 }
 
@@ -565,7 +565,7 @@ section {
 .about-text p {
   font-size: 1.1rem; /* INSTRUKSI: Ukuran text */
   line-height: 1.8; /* EFEK: Jarak antar baris untuk readability */
-  color: #666; /* INSTRUKSI: Warna text */
+  color: #ffffff; /* INSTRUKSI: Warna text */
   margin-bottom: 30px; /* INSTRUKSI: Jarak antar paragraf */
 }
 
@@ -585,13 +585,13 @@ section {
 /* Label detail (Nama:, Email:, dll) */
 .detail-label {
   font-weight: 600; /* PENJELASAN: Semi-bold */
-  color: #2c3e50; /* INSTRUKSI: Warna label */
+  color: #ffffff; /* INSTRUKSI: Warna label */
   min-width: 120px; /* INSTRUKSI: Lebar minimum untuk alignment */
 }
 
 /* Value detail (isi dari label) */
 .detail-value {
-  color: #666; /* INSTRUKSI: Warna value */
+  color: #ffffff; /* INSTRUKSI: Warna value */
 }
 
 /* Gambar di kolom kanan about */
@@ -618,6 +618,10 @@ section {
 */
 
 /* Container untuk skills content */
+.skills {
+  background: #373737; /* INSTRUKSI: Warna background section */
+}
+
 .skills-content {
   max-width: 1000px; /* INSTRUKSI: Lebar maksimal content */
   margin: 0 auto; /* EFEK: Center alignment */
@@ -631,7 +635,7 @@ section {
 /* Judul kategori */
 .skills-category h3 {
   font-size: 1.8rem; /* INSTRUKSI: Ukuran judul kategori */
-  color: #2c3e50; /* INSTRUKSI: Warna judul */
+  color: #ffffff; /* INSTRUKSI: Warna judul */
   margin-bottom: 30px; /* INSTRUKSI: Jarak ke skills grid */
   text-align: center; /* EFEK: Center alignment */
 }
@@ -650,9 +654,9 @@ section {
 .skill-item {
   text-align: center; /* EFEK: Center alignment untuk content */
   padding: 20px; /* INSTRUKSI: Padding dalam card */
-  background: white; /* INSTRUKSI: Background card */
+  background: rgb(210, 210, 210); /* INSTRUKSI: Background card */
   border-radius: 10px; /* INSTRUKSI: Kelengkungan sudut */
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* EFEK: Shadow untuk depth */
+  box-shadow: 0 5px 15px rgb(0, 0, 0); /* EFEK: Shadow untuk depth */
   transition: transform 0.3s ease; /* EFEK: Smooth hover effect */
 }
 
@@ -664,14 +668,14 @@ section {
 /* Icon skill (Font Awesome) */
 .skill-icon {
   font-size: 3rem; /* INSTRUKSI: Ukuran icon */
-  color: #3498db; /* INSTRUKSI: Warna icon (primary color) */
+  color: #d6be46; /* INSTRUKSI: Warna icon (primary color) */
   margin-bottom: 15px; /* INSTRUKSI: Jarak ke judul */
 }
 
 /* Judul skill */
 .skill-item h4 {
   font-size: 1.2rem; /* INSTRUKSI: Ukuran judul skill */
-  color: #2c3e50; /* INSTRUKSI: Warna judul */
+  color: #000000; /* INSTRUKSI: Warna judul */
   margin-bottom: 15px; /* INSTRUKSI: Jarak ke progress bar */
 }
 
@@ -690,8 +694,8 @@ section {
   height: 100%; /* EFEK: Full height parent */
   background: linear-gradient(
     90deg,
-    #3498db,
-    #2980b9
+    #ffe354,
+    #d2b225
   ); /* INSTRUKSI: Gradient warna progress */
   border-radius: 4px; /* INSTRUKSI: Match parent radius */
   width: 0; /* PENJELASAN: Initial 0, diset via JS dengan data-width */
@@ -701,7 +705,7 @@ section {
 /* Percentage text untuk skill */
 .skill-percentage {
   font-weight: 600; /* PENJELASAN: Semi-bold */
-  color: #3498db; /* INSTRUKSI: Warna percentage (match progress bar) */
+  color: #ffe354; /* INSTRUKSI: Warna percentage (match progress bar) */
 }
 
 /* Container untuk soft skills (professional skills) */
@@ -720,7 +724,7 @@ section {
   align-items: center; /* EFEK: Vertical center */
   gap: 15px; /* INSTRUKSI: Jarak antara icon dan text */
   padding: 20px; /* INSTRUKSI: Padding dalam card */
-  background: white; /* INSTRUKSI: Background card */
+  background: rgb(211, 211, 211); /* INSTRUKSI: Background card */
   border-radius: 10px; /* INSTRUKSI: Kelengkungan sudut */
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* EFEK: Shadow untuk depth */
   transition: transform 0.3s ease; /* EFEK: Smooth hover effect */
@@ -734,13 +738,13 @@ section {
 /* Icon untuk soft skill */
 .soft-skill-item i {
   font-size: 1.5rem; /* INSTRUKSI: Ukuran icon */
-  color: #3498db; /* INSTRUKSI: Warna icon */
+  color: #d6be46; /* INSTRUKSI: Warna icon */
 }
 
 /* Text untuk soft skill */
 .soft-skill-item span {
   font-weight: 500; /* PENJELASAN: Medium weight */
-  color: #2c3e50; /* INSTRUKSI: Warna text */
+  color: #000000; /* INSTRUKSI: Warna text */
 }
 
 /* ===================================
@@ -762,7 +766,7 @@ section {
 
 /* Portfolio section dengan background */
 .portfolio {
-  background: #f8f9fa; /* INSTRUKSI: Warna background section */
+  background: #460a0a; /* INSTRUKSI: Warna background section */
 }
 
 /* Container untuk filter buttons */
@@ -776,9 +780,9 @@ section {
 /* Individual filter button */
 .filter-btn {
   padding: 10px 25px; /* INSTRUKSI: Padding button */
-  background: white; /* INSTRUKSI: Background default */
-  border: 2px solid #3498db; /* INSTRUKSI: Border color */
-  color: #3498db; /* INSTRUKSI: Text color */
+  background: rgb(54, 9, 9); /* INSTRUKSI: Background default */
+  border: 2px solid #000000; /* INSTRUKSI: Border color */
+  color: #ffffff; /* INSTRUKSI: Text color */
   border-radius: 25px; /* INSTRUKSI: Rounded button */
   cursor: pointer; /* EFEK: Pointer cursor saat hover */
   transition: all 0.3s ease; /* EFEK: Smooth hover effect */
@@ -788,7 +792,7 @@ section {
 /* Hover dan active state untuk filter button */
 .filter-btn:hover,
 .filter-btn.active {
-  background: #3498db; /* EFEK: Background berubah saat hover/active */
+  background: #db3434; /* EFEK: Background berubah saat hover/active */
   color: white; /* EFEK: Text berubah putih */
 }
 
@@ -804,7 +808,7 @@ section {
 
 /* Individual portfolio item card */
 .portfolio-item {
-  background: white; /* INSTRUKSI: Background card */
+  background: rgb(0, 0, 0); /* INSTRUKSI: Background card */
   border-radius: 10px; /* INSTRUKSI: Kelengkungan sudut */
   overflow: hidden; /* EFEK: Hide overflow untuk image zoom */
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* EFEK: Shadow untuk depth */
@@ -843,12 +847,7 @@ section {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(
-    52,
-    152,
-    219,
-    0.9
-  ); /* INSTRUKSI: Warna overlay dengan opacity */
+  background: rgba(219, 52, 52, 0.9); /* INSTRUKSI: Warna overlay dengan opacity */
   display: flex;
   align-items: center; /* EFEK: Vertical center */
   justify-content: center; /* EFEK: Horizontal center */
@@ -864,7 +863,7 @@ section {
 /* Info di dalam overlay */
 .portfolio-info {
   text-align: center; /* EFEK: Center alignment */
-  color: white; /* INSTRUKSI: Warna text */
+  color: rgb(0, 0, 0); /* INSTRUKSI: Warna text */
 }
 
 /* Judul di overlay */
@@ -882,7 +881,7 @@ section {
 .portfolio-link {
   display: inline-block;
   margin: 0 10px; /* INSTRUKSI: Jarak antar links */
-  color: white; /* INSTRUKSI: Warna icon */
+  color: rgb(0, 0, 0); /* INSTRUKSI: Warna icon */
   font-size: 1.5rem; /* INSTRUKSI: Ukuran icon */
   text-decoration: none;
   transition: transform 0.3s ease; /* EFEK: Smooth hover effect */
@@ -901,13 +900,13 @@ section {
 /* Judul portfolio di content area */
 .portfolio-content h4 {
   font-size: 1.3rem; /* INSTRUKSI: Ukuran judul */
-  color: #2c3e50; /* INSTRUKSI: Warna judul */
+  color: #ffffff; /* INSTRUKSI: Warna judul */
   margin-bottom: 10px; /* INSTRUKSI: Jarak ke deskripsi */
 }
 
 /* Deskripsi portfolio */
 .portfolio-content p {
-  color: #666; /* INSTRUKSI: Warna text */
+  color: #ffffff; /* INSTRUKSI: Warna text */
   line-height: 1.6; /* EFEK: Jarak antar baris */
   margin-bottom: 15px; /* INSTRUKSI: Jarak ke technology tags */
 }
@@ -922,8 +921,8 @@ section {
 /* Individual technology tag */
 .tech-tag {
   padding: 5px 12px; /* INSTRUKSI: Padding tag */
-  background: #e8f4fd; /* INSTRUKSI: Background tag (biru muda) */
-  color: #3498db; /* INSTRUKSI: Warna text tag */
+  background: #887d7d; /* INSTRUKSI: Background tag (biru muda) */
+  color: #711b1b; /* INSTRUKSI: Warna text tag */
   border-radius: 15px; /* INSTRUKSI: Rounded tag */
   font-size: 0.9rem; /* INSTRUKSI: Ukuran text */
   font-weight: 500; /* PENJELASAN: Medium weight */
@@ -954,15 +953,19 @@ section {
   margin: 0 auto; /* EFEK: Center alignment */
 }
 
+.education {
+  background: #0b88a4; /* INSTRUKSI: Warna background section */
+}
+
 /* Card untuk setiap pendidikan */
 .education-card {
   display: flex; /* PENJELASAN: Flexbox untuk layout */
   align-items: flex-start; /* EFEK: Align ke atas */
   gap: 25px; /* INSTRUKSI: Jarak antara icon dan info */
-  background: white; /* INSTRUKSI: Background putih */
+  background: rgb(210, 210, 210); /* INSTRUKSI: Background putih */
   padding: 30px; /* INSTRUKSI: Padding dalam card */
   border-radius: 15px; /* INSTRUKSI: Sudut melengkung */
-  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1); /* EFEK: Shadow halus */
+  box-shadow: 0 5px 20px rgb(56, 52, 28); /* EFEK: Shadow halus */
   transition: all 0.3s ease; /* EFEK: Smooth transition */
   border-left: 4px solid var(--primary-color); /* INSTRUKSI: Border kiri aksen */
 }
@@ -970,7 +973,7 @@ section {
 /* Hover effect untuk card */
 .education-card:hover {
   transform: translateY(-5px); /* EFEK: Naik sedikit */
-  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15); /* EFEK: Shadow lebih dalam */
+  box-shadow: 0 8px 30px rgb(60, 54, 33); /* EFEK: Shadow lebih dalam */
 }
 
 /* Icon container */
@@ -987,7 +990,7 @@ section {
   display: flex; /* PENJELASAN: Flex untuk center icon */
   align-items: center; /* EFEK: Center vertical */
   justify-content: center; /* EFEK: Center horizontal */
-  color: white; /* INSTRUKSI: Warna icon putih */
+  color: rgb(255, 255, 255); /* INSTRUKSI: Warna icon putih */
   font-size: 1.5rem; /* INSTRUKSI: Ukuran icon */
 }
 
@@ -1015,7 +1018,7 @@ section {
 /* Styling untuk major, year, gpa */
 .education-info p {
   font-size: 0.95rem; /* INSTRUKSI: Ukuran font */
-  color: #666; /* INSTRUKSI: Warna abu-abu */
+  color: #000000; /* INSTRUKSI: Warna abu-abu */
   margin-bottom: 8px; /* INSTRUKSI: Jarak antar paragraf */
   display: flex; /* PENJELASAN: Flex untuk icon */
   align-items: center; /* EFEK: Center vertical */
@@ -1037,7 +1040,7 @@ section {
 /* Item dalam list prestasi */
 .education-achievements li {
   font-size: 0.9rem; /* INSTRUKSI: Ukuran font */
-  color: #555; /* INSTRUKSI: Warna text */
+  color: #000000; /* INSTRUKSI: Warna text */
   margin-bottom: 6px; /* INSTRUKSI: Jarak antar item */
   line-height: 1.5; /* EFEK: Line spacing */
 }
@@ -1072,6 +1075,10 @@ section {
   margin: 0 auto; /* EFEK: Center alignment */
 }
 
+.experience {
+  background: #d6be46; /* INSTRUKSI: Warna background section */
+}
+
 /* Container timeline */
 .timeline {
   position: relative; /* PENJELASAN: Untuk positioning garis dan bullets */
@@ -1086,7 +1093,7 @@ section {
   top: 0;
   bottom: 0;
   width: 2px; /* INSTRUKSI: Ketebalan garis */
-  background: #3498db; /* INSTRUKSI: Warna garis timeline */
+  background: #473f10; /* INSTRUKSI: Warna garis timeline */
 }
 
 /* Individual timeline item */
@@ -1105,9 +1112,9 @@ section {
   width: 16px; /* INSTRUKSI: Ukuran bullet */
   height: 16px; /* INSTRUKSI: Ukuran bullet */
   border-radius: 50%; /* EFEK: Bulat sempurna */
-  background: #3498db; /* INSTRUKSI: Warna bullet */
+  background: #473f10; /* INSTRUKSI: Warna bullet */
   border: 3px solid white; /* EFEK: Border putih untuk kontras */
-  box-shadow: 0 0 0 3px #3498db; /* EFEK: Outer ring */
+  box-shadow: 0 0 0 3px #473f10; /* EFEK: Outer ring */
 }
 
 /* Date label pada timeline */
@@ -1123,7 +1130,7 @@ section {
 .timeline-date span {
   display: inline-block;
   padding: 5px 10px; /* INSTRUKSI: Padding date badge */
-  background: #3498db; /* INSTRUKSI: Background badge */
+  background: #473f10; /* INSTRUKSI: Background badge */
   color: white; /* INSTRUKSI: Warna text */
   border-radius: 15px; /* INSTRUKSI: Rounded badge */
   font-size: 0.9rem; /* INSTRUKSI: Ukuran text */
@@ -1132,7 +1139,7 @@ section {
 
 /* Card content timeline */
 .timeline-content {
-  background: white; /* INSTRUKSI: Background card */
+  background: rgb(211, 211, 211); /* INSTRUKSI: Background card */
   padding: 25px; /* INSTRUKSI: Padding dalam card */
   border-radius: 10px; /* INSTRUKSI: Kelengkungan sudut */
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* EFEK: Shadow untuk depth */
@@ -1148,7 +1155,7 @@ section {
 /* Company/institusi name */
 .timeline-content h4 {
   font-size: 1.2rem; /* INSTRUKSI: Ukuran company name */
-  color: #3498db; /* INSTRUKSI: Warna company (primary color) */
+  color: #d6be46; /* INSTRUKSI: Warna company (primary color) */
   margin-bottom: 15px; /* INSTRUKSI: Jarak ke deskripsi */
 }
 
@@ -1178,7 +1185,7 @@ section {
   content: "▶"; /* INSTRUKSI: Icon bullet (bisa ganti: ✓, •, ►, dll) */
   position: absolute;
   left: 0;
-  color: #3498db; /* INSTRUKSI: Warna bullet */
+  color: #d6be46; /* INSTRUKSI: Warna bullet */
   font-size: 0.8rem; /* INSTRUKSI: Ukuran bullet */
 }
 
@@ -1201,7 +1208,7 @@ section {
 
 /* Contact section dengan background */
 .contact {
-  background: #f8f9fa; /* INSTRUKSI: Warna background section */
+  background: #5d3603; /* INSTRUKSI: Warna background section */
 }
 
 /* Container untuk contact content - 2 kolom */
@@ -1214,7 +1221,7 @@ section {
 /* Judul contact info */
 .contact-info h3 {
   font-size: 1.8rem; /* INSTRUKSI: Ukuran judul */
-  color: #2c3e50; /* INSTRUKSI: Warna judul */
+  color: #ffe354; /* INSTRUKSI: Warna judul */
   margin-bottom: 30px; /* INSTRUKSI: Jarak ke contact items */
 }
 
@@ -1237,7 +1244,7 @@ section {
   justify-content: center;
   width: 50px; /* INSTRUKSI: Ukuran icon container */
   height: 50px; /* INSTRUKSI: Ukuran icon container */
-  background: #3498db; /* INSTRUKSI: Background icon (primary color) */
+  background: #d6be46; /* INSTRUKSI: Background icon (primary color) */
   color: white; /* INSTRUKSI: Warna icon */
   border-radius: 50%; /* EFEK: Bulat sempurna */
   font-size: 1.2rem; /* INSTRUKSI: Ukuran icon */
@@ -1266,7 +1273,7 @@ section {
 /* Judul form */
 .contact-form h3 {
   font-size: 1.8rem; /* INSTRUKSI: Ukuran judul */
-  color: #2c3e50; /* INSTRUKSI: Warna judul */
+  color: #d6be46; /* INSTRUKSI: Warna judul */
   margin-bottom: 30px; /* INSTRUKSI: Jarak ke form fields */
 }
 
@@ -1291,7 +1298,7 @@ section {
 .form-group input:focus,
 .form-group textarea:focus {
   outline: none; /* EFEK: Remove default outline */
-  border-color: #3498db; /* EFEK: Border berubah biru saat focus */
+  border-color: #d6be46; /* EFEK: Border berubah biru saat focus */
 }
 
 /* Textarea specific styling */
@@ -1317,7 +1324,7 @@ section {
 
 /* Footer section */
 .footer {
-  background: #2c3e50; /* INSTRUKSI: Warna background footer (gelap) */
+  background: #000000; /* INSTRUKSI: Warna background footer (gelap) */
   color: white; /* INSTRUKSI: Warna text */
   padding: 30px 0; /* INSTRUKSI: Padding top-bottom */
 }
@@ -1352,7 +1359,7 @@ section {
 
 /* Hover effect social link di footer */
 .footer-social .social-link:hover {
-  background: #3498db; /* EFEK: Background berubah biru saat hover */
+  background: #d6be46; /* EFEK: Background berubah biru saat hover */
 }
 
 /* ===================================
@@ -1377,7 +1384,7 @@ section {
   right: 30px; /* INSTRUKSI: Posisi dari kanan */
   width: 50px; /* INSTRUKSI: Ukuran button */
   height: 50px; /* INSTRUKSI: Ukuran button */
-  background: #3498db; /* INSTRUKSI: Warna background */
+  background: #d6be46; /* INSTRUKSI: Warna background */
   color: white; /* INSTRUKSI: Warna icon */
   border-radius: 50%; /* EFEK: Bulat sempurna */
   display: flex;
@@ -1398,7 +1405,7 @@ section {
 
 /* Hover effect scroll button */
 .scroll-top:hover {
-  background: #2980b9; /* EFEK: Background lebih gelap saat hover */
+  background: #d6be46; /* EFEK: Background lebih gelap saat hover */
   transform: translateY(-3px); /* EFEK: Naik sedikit */
 }
 

@@ -124,11 +124,11 @@ document.addEventListener("DOMContentLoaded", function () {
     // INSTRUKSI: Ubah 50 untuk mengatur kapan background muncul
     if (window.scrollY > 50) {
       // Tambahkan background solid saat scroll down
-      navbar.style.background = "rgba(255, 255, 255, 0.95)"; // INSTRUKSI: Ganti warna
+      navbar.style.background = "rgba(31, 31, 31, 0.95)"; // INSTRUKSI: Ganti warna
       navbar.style.backdropFilter = "blur(10px)";
     } else {
       // Kembalikan ke background transparent/original saat di top
-      navbar.style.background = "rgba(255, 255, 255, 0.95)";
+      navbar.style.background = "rgba(0, 0, 0, 0.95)";
     }
   });
 
@@ -161,9 +161,8 @@ document.addEventListener("DOMContentLoaded", function () {
   // INSTRUKSI: Edit array ini untuk mengubah text yang ditampilkan
   // PENJELASAN: Bisa tambah/kurangi sesuai kebutuhan, tidak ada limit
   const textArray = [
-    "Web Developer", // INSTRUKSI: Ganti dengan profesi Anda
-    "UI/UX Designer", // INSTRUKSI: Atau skill yang dikuasai
-    "Frontend Developer", // INSTRUKSI: Bisa tambah sebanyak mungkin
+    "Electronics Engineer", // INSTRUKSI: Ganti dengan profesi Anda
+    "Technology Enthusiast", // INSTRUKSI: Bisa tambah sebanyak mungkin
     "Creative Problem Solver", // INSTRUKSI: Atau personality trait
   ];
 
